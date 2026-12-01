@@ -104,23 +104,23 @@ Before starting, ensure you understand:
 
 ### 1. 📚 Conceptual Understanding
 
-- [ ] Read through learning resources
+- [x] Read through learning resources
 
-- [ ] Watch at least one video tutorial
+- [x] Watch at least one video tutorial
 
-- [ ] Take notes on key concepts
+- [x] Take notes on key concepts
 
-- [ ] Understand why this topic matters
+- [x] Understand why this topic matters
 
 ### 2. 💻 Hands-On Practice
 
-- [ ] Set up your environment
+- [x] Set up your environment
 
-- [ ] Complete coding exercises
+- [x] Complete coding exercises
 
-- [ ] Experiment with examples
+- [x] Experiment with examples
 
-- [ ] Debug and troubleshoot issues
+- [x] Debug and troubleshoot issues
 
 ### 3. 🚀 Mini Project
 
@@ -137,9 +137,9 @@ Build a practical project applying NumPy Basics - Array Operations & Vectorizati
 
 ### 4. 📝 Documentation
 
-- [ ] Comment your code clearly
+- [x] Comment your code clearly
 
-- [ ] Update this README with your learnings
+- [x] Update this README with your learnings
 
 - [ ] Note any challenges you faced
 
@@ -269,19 +269,30 @@ Before you finish Day 1:
 **What I learned today:**
 
 ```
-[Write your key takeaways]
+np zeros
+np ones
+np linspace
+np arange
+diff btw linspace and arange
+np reshape
+np random rand
+arith ops
+np sqrt
+min max mean median sd
+indexing
+T and flatten
 ```
 
 **Challenges I faced:**
 
 ```
-[What was difficult?]
+syntax
 ```
 
 **How I overcame them:**
 
 ```
-[Your solutions]
+not required
 ```
 
 **Questions for the community:**
@@ -293,7 +304,7 @@ Before you finish Day 1:
 **Tomorrow's prep:**
 
 ```
-[What will you study for Day 2?]
+adv np
 ```
 
 ---
